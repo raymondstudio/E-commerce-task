@@ -2,7 +2,7 @@
 https://sendoatelier.netlify.app
 
 
-# E-commerce Task — Vite + React + TypeScript
+# E-commerce Website for an Online Digital Store— Vite + React + TypeScript
 
 A responsive, component-driven e-commerce storefront built with Vite, React, TypeScript, Tailwind CSS and a collection of UI primitives (shadcn/ Radix UI). This repository demonstrates a modern frontend architecture with a product catalog, product detail pages, a cart & checkout flow, and order history.
 
